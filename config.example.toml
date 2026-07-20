@@ -1,0 +1,27 @@
+# Copy to config.toml and edit. All fields are optional; these are the defaults.
+# Secrets (eBay credentials) are NOT read from here — set them in the
+# environment: EBAY_CLIENT_ID and EBAY_CLIENT_SECRET.
+
+query = "Oakley Minute sunglasses"
+sources = ["ebay", "depop", "poshmark", "mercari", "oakley", "sunglasshut"]
+max_results_per_source = 50
+
+# Only show listings scoring at or above this (0-100). 60 is a good "serious
+# candidates only" threshold once you trust the scoring.
+min_score = 0
+
+# Price band for a used, genuine Minute. Tune to your region/market.
+typical_low = 40.0
+typical_high = 160.0
+suspicious_low = 20.0   # "new" below this is almost always counterfeit
+
+# Optional hard price filters.
+# max_price = 150.0
+# min_price = 25.0
+
+# Marketplace for the eBay Browse API.
+ebay_marketplace = "EBAY_US"
+
+# You can extend the keyword heuristics here if you learn new tells.
+# fake_keywords = ["replica", "fake", "aftermarket", "fits oakley"]
+# authentic_keywords = ["authentic", "genuine", "with box", "receipt"]
